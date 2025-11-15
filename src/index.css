@@ -1,0 +1,38 @@
+:root{
+  --dark: #111111;
+  --mid: #2f2f2f;
+  --light: #f6f6f6;
+  --accent: #ffcb74;
+}
+*{box-sizing:border-box}
+body { font-family: Roboto, Inter, system-ui, -apple-system, 'Segoe UI', Arial; margin:0; background: #f7f7f8; color:var(--dark); }
+
+.btn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-weight: 600;
+  margin-right: 8px;
+  text-shadow: 1px 1px 1px rgba(0,0,0,0.12);
+  transition: transform .12s, box-shadow .12s;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+  cursor: pointer;
+  border: none;
+  display:inline-flex; align-items:center; gap:8px;
+}
+.btn-accent { background: var(--accent); }
+.btn-dark { background: var(--dark); color: #fff; }
+.btn:hover { transform: scale(1.12); box-shadow: 0 12px 24px rgba(0,0,0,0.18); }
+
+.layout { display:flex; min-height:100vh; }
+.sidebar { width:300px; background:#fff; border-right:1px solid #eee; padding:20px; }
+.content { flex:1; padding:24px; }
+.card { background:#fff; border-radius:8px; padding:16px; box-shadow:0 6px 18px rgba(0,0,0,0.04); }
+.receipt-paper { width:80mm; padding:12px; border:2px solid var(--dark); border-radius:6px; background:var(--light); font-size:13px; }
+.receipt-header { font-family: 'Playfair Display', serif; text-align:center; white-space:pre-line; }
+.tel { font-family: 'Times New Roman', Roboto, serif; font-size:13px; }
+
+@media (max-width:900px){
+  .sidebar { display:none; }
+  .content { padding:12px; }
+  .receipt-paper { width:100%; }
+}
